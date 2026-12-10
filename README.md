@@ -175,8 +175,16 @@ Cada registro es una lista con el siguiente orden:
     "Antirrábica",
     "03/12/2026",
     "03/03/2027"
+  ],
+  [
+    "María Condori",
+    "Municipalidad de Calca",
+    "Michi",
+    "Gato",
+    "Triple Felina",
+    "15/11/2026",
+    "15/02/2027"
   ]
-]
 ```
 
 ---
